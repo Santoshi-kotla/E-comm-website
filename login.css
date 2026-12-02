@@ -1,0 +1,77 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+#login{
+    width:100%;
+    height:100vh;
+}
+h1{
+    margin:10px;
+}
+p{
+    margin:20px;
+}
+#login-form{
+    padding: 70px;
+    padding-top:20px;
+    width: 500px;
+    height: 550px;
+    border: 2px solid rgb(212, 12, 86);
+    border-radius: 10px;
+    position:absolute;
+    top:100px;
+    left:800px;
+    background-color: rgba(225, 108, 151,0.15);
+    text-align: center;
+}
+input[type="email"]{
+    width: 300px;
+    height: 30px;
+    border-radius: 15px;
+    border: 2px solid rgba(225, 108, 151, 0.15);
+    padding-left: 10px;
+}
+input[type="password"]{
+    width: 300px;
+    height: 30px;
+    border-radius: 15px;
+    border: 2px solid rgba(225, 108, 151, 0.15);
+    padding-left: 10px;
+}
+#bar{
+    height:4vh;
+    display: flex;
+    flex-direction: row;
+    align-items:center;
+    justify-content:space-between
+}
+#login-button{
+    width: 150px;
+    height: 30px;
+    border-radius: 15px;
+    border: 2px solid rgba(225, 108, 151, 0.15);
+    margin:20px;
+}
+#login-button:hover{
+   background-color: rgb(212, 12, 86);
+    
+}
+#google-button,#facebook-button{
+    width: 250px;
+    height: 5vh;
+    border-radius: 25px;
+    border: 2px solid rgba(225, 108, 151, 0.15);
+    margin:9px;
+    margin-bottom:0;
+    font-weight: bold;
+    padding:10px;
+}
+#google-button:hover,#facebook-button:hover{
+    background-color:black;
+    color:white;
+}
+.fa-google,.fa-facebook{
+    color:rgb(212, 12, 86);
+}

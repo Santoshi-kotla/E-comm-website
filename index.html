@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+<body>
+    <div id="header">
+    <div id="shipping">
+        <i class="fa-solid fa-truck"></i><span>Free Shipping on orders above &#8377;999</span><span></span>
+    </div>
+    <div class="login">
+        <i class="fa-solid fa-user"></i>
+        <a href="login.html" class="link">Login</a>
+        <span>|</span>
+        <a href="register.html" class="link">Register</a>
+        <span>|</span>
+        <button type="button" class="btn btn-dark position-relative">
+            <i class="fa-solid fa-cart-shopping"></i>
+        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+            0
+            <span class="visually-hidden">unread messages</span>
+        </span>
+        </button>
+    </div>
+    </div>
+    <div id="header2">
+    <div id="logo"><span id="logo1">Shop</span>
+        <span id="logo2">Easy</span>
+    </div>
+    <div id="icons">
+        <ul>
+            <button id="but-head1"><li>Home</li></button>
+            <button id="but-head1"><li>Shop</li></button>
+            <select id="drop-down">
+                <option value="categories" selected>Categories</option>
+                <option value="women">Women</option>
+                <option value="men">Men</option>    
+                <option value="footwear">Footwear</option>
+                <option value="accessories">Accessories</option>
+            </select>
+            <button id="but-head1"><li>About</li></button>
+            <button id="but-head1"><li>Contact</li></button>
+        </ul>
+    </div>
+        <div id="search">
+            <input type="text" placeholder=" Search for products" id="search-input">
+            <button type="submit" id="search-button"><i class="fa-solid fa-magnifying-glass"></i></button>
+    </div>
+    </div>
+    <div id="banner">
+        <img src="Trendy Pink Fashion Sale Banner.png" alt="Banner" id="photo">
+    </div>
+    <div>
+        <p id="heading">Shop by category</p>
+        <div id="categories">
+            <div class="category1">
+                <img src="women.jpeg" alt="Category 1" class="category-image" width="100" height="100">
+                <p class="category-name">Women</p>
+        </div>
+        <div class="category2">
+                <img src="men.jpeg" alt="Category 2" class="category-image" width="100" height="100">
+                <p class="category-name">Men</p>
+        </div>
+        <div class="category3">
+                <img src="Footwear.jpeg" alt="Category 3" class="category-image" width="100" height="100">
+                <p class="category-name">Footwear</p>
+         </div>
+        <div class="category4">
+                <img src="accessories.jpeg" alt="Category 4" class="category-image" width="100" height="100">
+                <p class="category-name">Accessories</p>
+        </div>
+        <div class="category5">
+                <img src="Bags.jpeg" alt="Category 5" class="category-image" width="100" height="100">
+                <p class="category-name">Bags</p>
+        </div>
+        <div class="category6">
+                <img src="Electronics.jpeg" alt="Category 6" class="category-image" width="100" height="100">
+                <p class="category-name">Electronics</p>
+        </div>
+        <div class="category7">
+                <img src="Beauty.jpeg" alt="Category 7" class="category-image" width="100" height="100">
+                <p class="category-name">Beauty</p>
+        </div>
+        <div class="category8">
+                <img src="Home decor.jpeg" alt="Category 8" class="category-image" width="100" height="100">
+                <p class="category-name">Home Decor</p>
+        </div>
+    </div>
+    <div class="view-all">
+            <button id="view-all-button">View All Products <i class="fa-solid fa-arrow-right-long"></i></button>
+    </div>
+    <div id="featured-products">
+        <p id="heading2">Featured Products</p>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="dress.jpeg" alt="Product 1" class="product-image" width="200" height="200">
+                <h3 class="product-name">Floral Dress</h3>
+                <p class="product-price">&#8377;999 <del>&#8377;1499</del></p>
+                <button class="add-to-cart-button"><i class="fa-solid fa-cart-shopping"></i> Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="jacket.jpeg" alt="Product 2" class="product-image" width="200" height="200">
+                <h3 class="product-name">Denim Jacket</h3>
+                <p class="product-price">&#8377;1299 <del>&#8377;1999</del></p>
+                <button class="add-to-cart-button"><i class="fa-solid fa-cart-shopping"></i> Add to Cart </button>
+            </div>
+            <div class="product-card">
+                <img src="shoes.jpeg" alt="Product 3" class="product-image" width="200" height="200">
+                <h3 class="product-name">White Sneakers</h3>
+                <p class="product-price">&#8377;1499 <del>&#8377;1199</del></p>
+                <button class="add-to-cart-button"><i class="fa-solid fa-cart-shopping"></i> Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="bag.jpeg" alt="Product 4" class="product-image" width="200" height="200">
+                <h3 class="product-name">Stylish Handbag</h3>
+                <p class="product-price">&#8377;1199 <del>&#8377;1899</del></p>
+                <button class="add-to-cart-button"><i class="fa-solid fa-cart-shopping"></i> Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="watch.jpeg" alt="Product 5" class="product-image" width="200" height="200">
+                <h3 class="product-name">Smart watch</h3>
+                <p class="product-price">&#8377;2499 <del>&#8377;3999</del></p>
+                <button class="add-to-cart-button"><i class="fa-solid fa-cart-shopping"></i> Add to Cart</button>
+        </div>
+        </div>
+        <div>
+        <div id="media">
+            <div class="shop-Easy">
+                <p><span id="logo3">Shop</span> <span id="logo4">Easy</span></p>
+                <p id="shop-Easy-slogan">Your perfect shopping partner</p>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-youtube"></i>
+                <i class="fa-brands fa-pinterest"></i>
+            </div>
+            <div id="quicklinks">
+                <ul id="links-footer">
+                    <li><p>Quick Links</p></li>
+                    <li><a href="#" class="link">Home</a></li>
+                    <li><a href="#" class="link">shop</a></li>
+                    <li><a href="#" class="link">About</a></li>
+                    <li><a href="#" class="link">contact</a></li>
+                </ul>
+            </div>
+        <div id="cate-footer">
+                <ul id="links-footer">
+                    <li><p>Categories</p></li>
+                    <li><a href="women.html" class="link">Women</a></li>
+                    <li><a href="men.html" class="link">Men</a></li>
+                    <li><a href="footwear.html" class="link">Footwear</a></li>
+                    <li><a href="accessories.html" class="link">Accessories</a></li>    
+                </ul>
+        </div>
+        <div id="customer-care">
+            <p>FAQ</p>
+            <p>Returns & Refunds</p>
+            <p>Shipping info</p>
+            <p>Terms & Conditions</p>
+        </div>
+        <div id="subscribe">
+            <p>Subscribe to our newsletter</p>
+            <p>Get the latest updates on new products and upcoming sales</p>
+            <input type="email" placeholder="Enter your email">
+            <button type="submit" id="subscribe-button">Subscribe</button>
+        </div>
+        </div>
+        <div class="footer">
+            <p>&copy; 2024 ShopEasy. All rights reserved.</p>
+            <p>Made with ❤️ by ShopEasy</p>
+        </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
